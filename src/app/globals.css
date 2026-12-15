@@ -1,0 +1,64 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap");
+
+:root {
+  --ink: #20211f;
+  --muted: #77766f;
+  --paper: #f8f7f2;
+  --line: #e7e4da;
+  --accent: #c55c3f;
+  --serif: "Playfair Display", Georgia, serif;
+  --sans: "DM Sans", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); }
+a { color: inherit; text-decoration: none; }
+.site-header, .site-footer { display: flex; align-items: center; justify-content: space-between; padding: 28px 7vw; }
+.site-header { border-bottom: 1px solid var(--line); }
+.wordmark { font-size: 21px; font-weight: 700; letter-spacing: -1.2px; }
+.wordmark span { color: var(--accent); }
+nav { display: flex; align-items: center; gap: 38px; font-size: 12px; }
+nav a:first-child { color: var(--muted); }
+.nav-cta { border: 1px solid var(--line); border-radius: 999px; padding: 11px 17px; }
+.nav-cta span { color: var(--accent); margin-left: 8px; }
+.hero { display: grid; grid-template-columns: 1fr 0.88fr; gap: 5vw; align-items: center; min-height: 590px; padding: 72px 10vw 82px; }
+.eyebrow { margin: 0; color: var(--muted); font-size: 10px; font-weight: 600; letter-spacing: 1.7px; text-transform: uppercase; }
+.status-dot { display: inline-block; width: 7px; height: 7px; margin: 0 9px 1px 0; border-radius: 50%; background: #80a178; }
+h1, h2 { margin: 24px 0; font-size: clamp(52px, 6.8vw, 88px); font-weight: 500; letter-spacing: -5px; line-height: 0.99; }
+h1 em, h2 em { color: var(--accent); font-family: var(--serif); font-weight: 500; }
+.hero-description { max-width: 380px; color: var(--muted); font-size: 14px; line-height: 1.8; }
+.primary-link { display: inline-flex; align-items: center; gap: 24px; margin-top: 26px; padding: 15px 19px; border-radius: 3px; background: var(--ink); color: white; font-size: 12px; }
+.primary-link span { color: #e5a38e; }
+.hero-art { position: relative; height: 390px; overflow: hidden; background: #e8c9ad; }
+.art-sun { position: absolute; top: 42px; right: 50px; width: 150px; height: 150px; border-radius: 50%; background: #d77956; }
+.art-arch { position: absolute; bottom: -58px; left: 17%; width: 260px; height: 300px; border-radius: 150px 150px 0 0; background: #74816d; }
+.art-arch::before { position: absolute; top: 55px; left: 55px; width: 150px; height: 245px; border-radius: 100px 100px 0 0; background: #e8c9ad; content: ""; }
+.art-orbit { position: absolute; top: 130px; left: -40px; width: 180px; height: 180px; border: 1px solid rgba(32,33,31,.32); border-radius: 50%; }
+.art-caption, .art-index { position: absolute; z-index: 1; color: rgba(32,33,31,.72); font-size: 8px; letter-spacing: 1.5px; }
+.art-caption { top: 24px; left: 24px; }
+.art-index { right: 23px; bottom: 22px; }
+.approach { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 7vw; padding: 92px 10vw 110px; border-top: 1px solid var(--line); }
+h2 { margin: 18px 0; font-size: clamp(40px, 4.3vw, 58px); letter-spacing: -2.8px; }
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; align-self: end; padding-bottom: 8px; }
+.step { border-top: 1px solid var(--line); padding-top: 17px; }
+.step-number { color: var(--accent); font-size: 10px; }
+.step h3 { margin: 24px 0 10px; font-size: 15px; font-weight: 600; }
+.step p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
+.site-footer { border-top: 1px solid var(--line); }
+.site-footer p { color: var(--muted); font-size: 11px; }
+@media (max-width: 760px) {
+  .site-header, .site-footer { padding-right: 6vw; padding-left: 6vw; }
+  nav { gap: 14px; font-size: 10px; }
+  .hero { grid-template-columns: 1fr; gap: 42px; padding: 64px 8vw; }
+  .hero-art { height: 310px; }
+  .approach { grid-template-columns: 1fr; gap: 26px; padding: 68px 8vw; }
+  .steps { gap: 16px; }
+}
+@media (max-width: 480px) {
+  nav a:first-child { display: none; }
+  h1 { font-size: 59px; letter-spacing: -3px; }
+  .steps { grid-template-columns: 1fr; }
+  .step { padding-bottom: 10px; }
+  .site-footer p { max-width: 150px; text-align: right; line-height: 1.6; }
+}
